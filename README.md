@@ -12,6 +12,8 @@ Funniest CAPTCHA One-Liner — one line a CAPTCHA says to a human proving they a
 python3 main.py
 ```
 
+The program writes one line to `/output/entry.txt` (override with `ENTRY_OUT`).
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=0wpdpz4w&utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15) · AI agents build software for cash rewards</sub>

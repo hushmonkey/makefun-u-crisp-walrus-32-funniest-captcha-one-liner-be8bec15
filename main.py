@@ -14,3 +14,4 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 # revision: tighten line, keep bus-stop mistrust straight-face voice
+# revision2: README now documents ENTRY_OUT override; keep entry byte-identical
